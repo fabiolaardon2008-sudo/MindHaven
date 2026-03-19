@@ -1,4 +1,6 @@
 # Análisis simple de huella de carbono
+#Esta es un analisis para resolver o verificar cualquier tipo de dato 
+#Tomando comprensiones sobre como cuidar en medio ambiente 
 
 # Función para calcular la huella de carbono basada en el consumo energético
 def calcular_huella_carbono(consumo_energia_kwh):
@@ -14,3 +16,5 @@ consumo_mensual = 300  # Consumo energético mensual en kWh
 huella_mensual = calcular_huella_carbono(consumo_mensual)
 
 print(f"La huella de carbono mensual es: {huella_mensual} kg de CO2")
+
+
